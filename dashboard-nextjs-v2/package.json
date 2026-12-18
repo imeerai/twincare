@@ -1,0 +1,52 @@
+{
+  "name": "twincare-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test:sync-engine": "tsx src/lib/__tests__/twinSyncEngine.test.ts",
+    "test:rules": "tsx src/lib/__tests__/referenceRules.test.ts",
+    "test:demo": "tsx src/lib/__tests__/demoTimeline.test.ts",
+    "test:outlook": "tsx src/lib/__tests__/outlook.test.ts",
+    "test:history": "tsx src/lib/__tests__/history.test.ts",
+    "test:trend": "tsx src/lib/__tests__/trend.test.ts",
+    "test:auth": "tsx src/lib/__tests__/auth.test.ts",
+    "test": "npm run test:outlook && npm run test:history && npm run test:trend && npm run test:auth && npm run test:sync-engine && npm run test:rules && npm run test:demo && npm run test:pairing && npm run test:live && npm run test:forecast",
+    "share": "node scripts/share.mjs",
+    "auth:setup": "node scripts/totp-setup.mjs",
+    "test:pairing": "tsx src/lib/__tests__/pairing.test.ts",
+    "test:live": "tsx src/lib/__tests__/liveState.test.ts",
+    "test:forecast": "tsx src/lib/__tests__/forecast.test.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-ssm": "^3.1154.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.1",
+    "@types/three": "^0.186.0",
+    "agentation": "^3.1.2",
+    "chart.js": "^4.5.1",
+    "framer-motion": "^13.4.5",
+    "lucide-react": "^1.52.0",
+    "next": "16.3.6",
+    "qrcode": "^1.5.4",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "^20",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.6",
+    "playwright-core": "^1.63.0",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}
